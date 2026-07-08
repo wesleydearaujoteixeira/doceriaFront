@@ -1,0 +1,27 @@
+@import "tailwindcss";
+
+@theme {
+  --font-serif: "Fraunces", ui-serif, Georgia, serif;
+  --font-sans: "Jost", ui-sans-serif, system-ui, sans-serif;
+
+  /* Dourado Champagne — tom principal dos CTAs e detalhes */
+  --color-gold-50: #fbf7ec;
+  --color-gold-100: #f5ecd3;
+  --color-gold-400: #ddbd5c;
+  --color-gold-500: #d4af37;
+  --color-gold-600: #b8942a;
+  --color-gold-700: #96771f;
+
+  /* Marrom Cacau — textos e superfícies escuras */
+  --color-cacao-800: #43301f;
+  --color-cacao-900: #2d1e17;
+  --color-cacao-950: #1f130d;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  @apply bg-stone-50 text-cacao-900 font-sans antialiased;
+}
